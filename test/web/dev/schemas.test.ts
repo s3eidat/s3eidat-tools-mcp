@@ -10,7 +10,7 @@ const ctx = tempCtx();
 describe('dev tools contract', () => {
   it('has the expected tools', () => {
     expect(tools.map((t) => t.name).sort()).toEqual([
-      'base64_decode', 'base64_encode', 'base_convert', 'bytes_convert', 'chmod_calc', 'color_contrast', 'cron_explain', 'css_clamp', 'css_units',
+      'base64_decode', 'base64_encode', 'base_convert', 'bytes_convert', 'chmod_calc', 'color_contrast', 'color_convert', 'cron_explain', 'css_clamp', 'css_units',
       'gitignore_generate', 'hash_compute', 'http_status', 'id_generate', 'id_inspect', 'ip_in_range', 'jwt_decode',
       'meta_tags_generate', 'regex_test', 'subnet_calc', 'time_convert', 'url_decode', 'url_encode', 'url_parse', 'useragent_parse',
     ].sort());

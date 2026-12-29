@@ -96,6 +96,7 @@ File inputs: local path or base64. File outputs: written to the given `output` p
 - `bytes_convert`: Text ⇄ UTF-8 bytes (web: https://s3eidat.github.io/base-convert/)
 - `chmod_calc`: chmod calculator (web: https://s3eidat.github.io/chmod-calc/)
 - `color_contrast`: Colour contrast checker (WCAG)
+- `color_convert`: Colour converter (HEX, RGB, HSL, OKLCH)
 - `cron_explain`: Cron explain (web: https://s3eidat.github.io/cron-explain/)
 - `css_clamp`: Fluid CSS clamp() (web: https://s3eidat.github.io/css-units/)
 - `css_units`: CSS unit converter (web: https://s3eidat.github.io/css-units/)
