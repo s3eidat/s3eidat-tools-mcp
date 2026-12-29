@@ -73,7 +73,7 @@ If the server was started with `--compact`, you will only see `s3eidat_find_tool
 | Passwords | `password_generate`, `password_check` |
 | Encrypt / decrypt (compatible with the website) | `crypto_text_encrypt`, `crypto_text_decrypt`, `crypto_file_encrypt`, `crypto_file_decrypt` |
 | Hide a message in an image | `crypto_stego_hide`, `crypto_stego_reveal` |
-| QR codes and barcodes | `qr_generate`, `qr_wifi`, `qr_read`, `barcode_generate` |
+| QR codes and barcodes | `qr_generate`, `qr_wifi`, `qr_vcard`, `qr_read`, `barcode_generate` |
 | Documents as PDF | `doc_invoice`, `doc_receipt`, `doc_business_cards`, `doc_labels`, `doc_calendar`, `doc_resume`, `doc_attendance_sheet` |
 | Read a web page (uses the network) | `ai_web_fetch` (clean markdown; respects robots.txt; no JavaScript-only pages) |
 | Any document → markdown you can read | `ai_html_to_markdown`, `ai_pdf_to_markdown`, `ai_docx_to_markdown`, `ai_xlsx_to_markdown`, `ai_pptx_to_markdown` |

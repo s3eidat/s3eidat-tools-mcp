@@ -166,6 +166,7 @@ File inputs: local path or base64. File outputs: written to the given `output` p
 - `barcode_generate`: Barcode generator (web: https://s3eidat.github.io/barcode-gen/)
 - `qr_generate`: QR code generator (web: https://s3eidat.github.io/qr-studio/)
 - `qr_read`: QR code reader (web: https://s3eidat.github.io/qr-scanner/)
+- `qr_vcard`: Contact QR code (vCard)
 - `qr_wifi`: Wi-Fi QR code and card (web: https://s3eidat.github.io/wifi-card/)
 
 ## Document makers
